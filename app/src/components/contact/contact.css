@@ -1,0 +1,10 @@
+.es1{
+    background-color: black;
+    height: 600px;
+}
+.esh{
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

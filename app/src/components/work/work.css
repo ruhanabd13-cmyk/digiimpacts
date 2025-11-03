@@ -1,0 +1,63 @@
+*{
+    background-color: rgb(20, 20, 16);
+    font-family: sans-serif;
+}
+
+
+
+
+
+
+.wbackgroundclr{
+    background-color: rgb(20, 20, 16);
+}
+.whone{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    color: whitesmoke;
+    align-items: center;
+    padding: 30px;
+}
+
+.wpic1{
+    height: 500px;
+    width: 500px;
+    border-radius: 10px;
+    padding-left: 10px;
+}
+.whfour{
+    color: greenyellow;
+    padding-left: 10px;
+}
+.whtwo{
+    color: whitesmoke;
+    
+    padding-left: 10px;
+}
+.wimgs{
+    display: flex;
+    gap: 100px;
+   
+}
+.wpic2{
+     height: 700px;
+    width: 600px;
+    border-radius: 10px;
+ 
+
+}
+.wbtn3{
+    background-color: greenyellow;
+    color: black;
+    height: 200px;
+
+    width: 200px;
+    border-radius: 200px;
+    
+}
+.wbtn1{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}

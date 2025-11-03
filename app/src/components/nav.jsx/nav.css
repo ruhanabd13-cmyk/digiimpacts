@@ -1,0 +1,36 @@
+
+*{
+    font-family: sans-serif;
+}
+
+
+
+.nav{
+    display: flex;
+    background-color: rgb(20, 20, 16);
+    align-items: center;
+ padding-right: 5px;
+ padding-top: 5px;
+    justify-content: space-between;
+}
+.sp1{
+    display: flex;
+}
+.ul1{
+    display: flex;
+    gap: 15px;
+    list-style-type: none;
+}
+.a{
+    text-decoration: none;
+    color: white;
+}
+.bt1{
+    background-color: greenyellow;
+    border: transparent;
+    border-radius: 3px;
+    padding: 8px;
+
+}
+.na{
+    height: 50px;}

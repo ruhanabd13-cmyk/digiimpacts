@@ -1,0 +1,111 @@
+* {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+
+
+.abackground {
+    background-color: rgb(20, 20, 16);
+    height: 400px;
+    padding: 50px;
+    gap: 20px;
+
+}
+
+.ahone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+    color: white;
+}
+
+.adiv2 {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.abtn1 {
+    padding-left: 55px;
+    padding-right: 55px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    border-radius: 4px;
+    background-color: rgb(201, 243, 29);
+}
+
+.abtn3 {
+    padding-left: 55px;
+    padding-right: 55px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    border-radius: 4px;
+    background-color: rgb(29, 29, 29);
+    color: whitesmoke;
+
+}
+
+.abtn4 {
+    padding-left: 65px;
+    padding-right: 65px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    border-radius: 4px;
+    background-color: rgb(29, 29, 29);
+    color: whitesmoke;
+}
+
+.aimg {
+    width: 600px;
+    height: 600px;
+}
+
+.achild2 {
+    background-color: rgb(23, 23, 23);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.aparent {
+    display: flex;
+    padding: 10px;
+    background-color: rgb(23, 23, 23);
+}
+
+.achild1 {
+    display: flex;
+}
+
+.ah11 {
+    color: whitesmoke;
+    font: 1200px;
+    font-weight: 600px;
+}
+
+.ah44 {
+    color: whitesmoke;
+}
+
+.arow {
+    display: flex;
+    gap: 30px;
+}
+
+.abx1 {
+    background-color: rgb(29, 29, 29);
+    display: flex;
+    flex-direction: column;
+   height: 120px;
+   width: 250px;
+   border-radius: 10px;
+   padding: 10px;
+   color: whitesmoke;
+}
+.aimg2{
+    height: 60px;
+    width: 200px;
+}

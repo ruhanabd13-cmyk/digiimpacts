@@ -1,0 +1,58 @@
+.ss1{
+    display: flex;
+    background-color: black;
+    
+}
+.ss2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 70px;
+    gap: 40px;
+}
+.ss2h{
+    color: whitesmoke;
+}
+.ss2b{
+    background-color: greenyellow;
+    height: 100px;
+    width: 100px;
+   
+    border: transparent;
+    border-radius: 2000px;
+}
+.ss3{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 200px;
+ 
+    
+}
+.ss3p{
+    height: 100px;
+    width: 100px;
+}
+.ss3h{
+    color: whitesmoke;
+}
+.ss3bt{
+    background-color: black;
+    color: greenyellow;
+    border:2px solid  yellowgreen;
+    border-radius: 100px;
+    height: 30px;
+
+}
+.ss4{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 100px;
+    justify-content: center;
+}
+
+.ss2{
+    padding-top: 300px;
+}

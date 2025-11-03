@@ -1,0 +1,44 @@
+*{
+    font-family: sans-serif;
+    background-color: rgb(20, 20, 16);
+}
+
+.lbackground{
+    background-color: rgb(20, 20, 16);
+}
+.ldv1{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+.lho{
+    color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.ldiv1{
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    padding: 30px;
+}
+
+.lh5{
+    display: flex;
+    flex-direction: column;
+}
+.lbtn3{
+    background-color: greenyellow;
+    padding: 20px;
+    border-radius: 10px;
+    border: transparent;
+}
+.lhr1{
+    background-color: white;
+    width: 1250px;
+    height: 1px;
+  
+}
+
